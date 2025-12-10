@@ -1,0 +1,12 @@
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: xx-large;
+    background-color:cyan
+}
+.navbar a:hover{
+    color: crimson;
+}
+.navbar li{
+    list-style: none;
+}
