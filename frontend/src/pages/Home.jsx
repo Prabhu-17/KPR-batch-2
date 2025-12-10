@@ -4,8 +4,8 @@ import State from "../hooks/State"
 const Home = () => {
   return (
     <div>
-        {/* <State/>
-        <Effect/> */}
+        <State/>
+        <Effect/>
     </div>
   )
 }
